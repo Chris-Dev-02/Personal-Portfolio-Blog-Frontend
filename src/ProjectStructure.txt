@@ -1,0 +1,19 @@
+src/
+├── shared/                  # Todo lo global/reutilizable
+│   ├── assets/              # Imágenes, íconos, fuentes, etc.
+│   ├── components/          # Componentes reutilizables y genéricos
+│   ├── hooks/               # Hooks reutilizables
+│   ├── layouts/             # Layouts generales
+│   ├── services/            # Servicios o APIs globales (axios, auth, etc.)
+│   ├── store/               # Store global o configuraciones comunes
+│   ├── types/               # Tipos globales
+│   ├── utils/               # Funciones auxiliares globales
+│   └── constants/           # Constantes reutilizables (roles, rutas, textos, etc.)
+├── modules/                 # Features o dominios de la app
+│   ├── auth/
+│   ├── dashboard/
+│   └── ...
+├── routes/                  # Configuración de rutas
+├── App.tsx
+├── main.tsx
+└── vite-env.d.ts
